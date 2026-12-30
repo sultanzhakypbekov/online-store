@@ -80,7 +80,7 @@ Data is not persisted between application runs.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/OnlineStoreSystem.git
+git clone https://github.com/sultanzhakypbekov/online-store.git
 ```
 
 Navigate to the project directory:
