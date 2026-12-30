@@ -86,7 +86,7 @@ git clone https://github.com/sultanzhakypbekov/online-store.git
 Navigate to the project directory:
 
 ```bash
-cd OnlineStoreSystem
+cd online-store
 ```
 
 Compile the project:
